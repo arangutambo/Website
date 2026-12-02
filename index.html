@@ -95,14 +95,14 @@
         <span class="index">01</span>
         <h2>Projects</h2>
       </div>
-      <p class="lede-projects">Five independent re-analyses of public data, each with a written report, and two tools. Each re-analysis sets out to change something about a published result &mdash; the model, the correction, or the test &mdash; and reports what changed and what did not. Every figure is drawn from the project's own results, and every report says what it can and cannot support. The analysis code and reports were written with the assistance of Claude Code (Anthropic), and each report says so.</p>
+      <p class="lede-projects">Five independent re-analyses of public data, each with a written report, and two tools. Each re-analysis changes one thing about a published result (the model, the multiple-testing correction, or the statistical test) and checks whether the result still holds. Every figure is drawn from the project's own results, and every report lists its limitations. The analysis code and reports were written with the assistance of Claude Code (Anthropic), and each report says so.</p>
       <div class="tree">
     <article class="leaf" id="gwas" aria-labelledby="h-gwas">
       <p class="leaf-tag"><span>01 / GWAS</span></p>
       <div class="plate-body demo">
         <h3 id="h-gwas">Does ancestry fool a GWAS?</h3>
         <p class="meta">PLINK 2 &middot; bash/zsh &middot; Slurm job scripts &middot; R &middot; LD score regression &middot; 1000 Genomes chr22</p>
-        <p>Phenotypes simulated on real genotypes from 2,504 people, so both the true causal variants and the true amount of confounding are known. That makes it a test bench. Genomic inflation cannot say which part of an inflated scan is confounding and which is real signal; LD score regression claims its intercept can. Here it does &mdash; 1.05 where no confounder exists despite a tenfold inflation, 1.81 where one does &mdash; but it misclassifies 6 of 20 individual scans, so the report says not to lean on it.</p>
+        <p>Phenotypes simulated on real genotypes from 2,504 people, so both the true causal variants and the true amount of confounding are known. That makes it a test bench. Genomic inflation cannot say which part of an inflated scan is confounding and which is real signal; LD score regression claims its intercept can. Here it does &mdash; 1.05 where no confounder exists despite a tenfold inflation, 1.81 where one does &mdash; but it gets 6 of 20 individual scans wrong (3 false alarms, 3 misses), so it can't be trusted to judge a single scan.</p>
         <figure class="fig">
           <label class="switch"><input type="checkbox" id="adj" /> <span>Adjust for 10 PCs</span> <span class="tag-state" style="margin-left:auto"></span></label>
           <div class="swap">
@@ -117,7 +117,7 @@
           <div><b>1.05 vs 1.81</b><span style="text-transform:none">LD-score intercept, no confounder vs confounder</span></div>
         </div>
         <div class="links"><a href="reports/03_GWAS_population_structure_simulation_1000G.pdf">Report (PDF)</a><a href="https://github.com/arangutambo/gwas-1000g-simulation" target="_blank" rel="noopener">Code (GitHub)</a></div>
-        <p class="note">Run end to end on macOS under bash 3.2 and zsh. The Slurm scripts are syntax-checked but have not been run on a scheduler. Shell and REML smoke tests pass on Ubuntu, macOS and Windows in GitHub Actions; the full pipeline has not been run on Linux or Windows. The LD score regression was run end to end; its LD scores come from the sample being analysed rather than a matched reference panel. The report's last table says exactly this.</p>
+        <p class="note">Run end to end on macOS under bash 3.2 and zsh. The Slurm scripts are syntax-checked but have not been run on a scheduler. Shell and REML smoke tests pass on Ubuntu, macOS and Windows in GitHub Actions; the full pipeline has not been run on Linux or Windows. The LD score regression was run end to end; its LD scores come from the sample being analysed rather than a matched reference panel.</p>
       </div>
     </article>
 
@@ -126,7 +126,7 @@
       <div class="plate-body">
         <h3 id="h-ara">Does a mixed model keep a published plant GWAS calibrated?</h3>
         <p class="meta">Python &middot; NumPy &middot; mixed models &middot; 1001 Genomes &middot; 107 phenotypes</p>
-        <p>A re-analysis of Atwell et al. (2010) with 1.83 million SNPs. The paper already used a mixed model, so the questions are narrower: does its calibration finding replicate with a different implementation, does a leave-one-chromosome-out kinship matter, and do four loci chosen in advance localise? Only 137 of the paper's 199 lines are in the genotype release, and the report says what that costs.</p>
+        <p>A re-analysis of Atwell et al. (2010) with 1.83 million SNPs. The paper already used a mixed model, so the questions are narrower: does its calibration finding replicate with a different implementation, does a leave-one-chromosome-out kinship matter, and do four loci chosen in advance localise? Only 137 of the paper's 199 lines are in the genotype release, so each trait has 51 to 135 lines instead of up to 199. That lowers power: a locus that misses significance here, such as DOG1, may still be real.</p>
         <figure class="fig">
           <img src="figures/atwell-ft16.png" width="1224" height="696" loading="lazy" alt="Manhattan plots for flowering time at 16 degrees: the unadjusted scan has thousands of significant SNPs across all chromosomes; the mixed-model scan has one." />
           <figcaption>Flowering time (FT16): unadjusted scan above, mixed model below. Dashed line: Bonferroni threshold.</figcaption>
@@ -204,7 +204,7 @@
       <div class="plate-body">
         <h3 id="h-snpdist">snpdist: pairwise SNP distances, checked against a C reference</h3>
         <p class="meta">Python &middot; NumPy &middot; pytest &middot; ruff &middot; bioinformatics tool</p>
-        <p>A NumPy re-implementation of the idea behind <em>snp-dists</em>: the matrix of SNP differences between every pair of sequences in an alignment. Distances become matrix multiplications instead of a Python double loop. Correctness is tested against the real C program, and the README reports where the speed advantage disappears.</p>
+        <p>A NumPy re-implementation of the idea behind <em>snp-dists</em>: the matrix of SNP differences between every pair of sequences in an alignment. Distances become matrix multiplications instead of a Python double loop. Correctness is tested against the real C program. It beats the C program running on one thread, but on the largest test (500 sequences of 100 kb) it is no faster than the C program on eight threads.</p>
 <pre class="term" aria-label="Test and benchmark output"><span class="dim">$ python -m pytest -q</span>
 17 passed   <span class="dim">(4 compare the matrix with the C snp-dists binary)</span>
 <span class="dim">$ python bench/bench.py        # 500 seqs x 100 kb</span>
