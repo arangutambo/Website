@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anatomy Atlas for Obsidian — Antoine Haddad</title>
+  <meta name="description" content="Labelled anatomy plates for Obsidian, plus 1,051 spotter cards for Anki. 8 body regions, 82 plates, every label a link to its own structure note." />
+  <meta name="author" content="Antoine Haddad" />
+
+  <meta property="og:title" content="Anatomy Atlas for Obsidian" />
+  <meta property="og:description" content="8 body regions, 82 plates, 1,051 linked labels, and 1,051 spotter cards for Anki." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://antoinejhaddad.com/atlas.html" />
+  <meta property="og:image" content="https://antoinejhaddad.com/atlas/thorax-heart-back.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="atlas.css" />
+</head>
+<body>
+  <!-- The shop link. Replace it with the item's own Buy Me a Coffee link once the item exists. -->
+  <main class="frame">
+
+    <div class="palette" aria-hidden="true">
+      <span style="background:var(--brown)"></span>
+      <span style="background:var(--rust)"></span>
+      <span style="background:var(--green)"></span>
+      <span style="background:var(--paper-2)"></span>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><a href="beyond.html">← Beyond the lab</a></p>
+          <h1>Anatomy&nbsp;Atlas</h1>
+          <p class="role">For Obsidian and Anki · 8 regions · 82 plates · 1,051 labels · 1,051 cards</p>
+          <p class="lede">
+            Labelled anatomy plates that live in your notes. Every label is a
+            link to that structure's own note, every note shows its plate, and
+            a body map ties the regions together. I built it for my own medical
+            study, and this is the same atlas I use.
+          </p>
+
+          <nav class="chips" aria-label="Links">
+            <a class="buy" href="https://buymeacoffee.com/tonyhad/extras" target="_blank" rel="noopener">Get the atlas</a>
+            <a class="chip" href="#inside">What's inside</a>
+            <a class="chip" href="atlas-setup.html">Setup guide</a>
+          </nav>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="atlas/thorax-heart-back.jpg" width="1600" height="902" alt="The heart from behind, with coloured labels down each side pointing to the atria, ventricles, great vessels and cardiac veins." />
+        <figcaption>Thorax and heart · the heart from behind. Veins blue, arteries red, chambers violet.</figcaption>
+      </figure>
+    </header>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="section" id="how">
+      <div class="section-head">
+        <span class="index">01</span>
+        <h2>How it works</h2>
+      </div>
+      <p>
+        Each body region is one Excalidraw drawing. Each view sits in its own
+        frame: the plate in the middle, labels down each side, a pointer from
+        each label to its structure. Colours are layers: bones, muscles,
+        nerves, arteries, veins, organs and spaces.
+      </p>
+      <p>
+        Click a label and you're in that structure's note. Each note is a
+        blank template (location, relations, blood supply, innervation,
+        lymphatics, function, surface anatomy, clinical correlates) with its
+        plate already embedded, so your notes and the picture stay together.
+        Open any note and its backlinks show every plate it appears on.
+      </p>
+      <figure class="shot">
+        <img src="atlas/upper-limb-plexus.jpg" width="1600" height="902" loading="lazy" alt="Gray's plan of the brachial plexus with labels for the roots, cords and terminal nerves." />
+        <figcaption>Upper limb · the brachial plexus, roots to terminal nerves.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== STUDY ===== -->
+    <section class="section" id="study">
+      <div class="section-head">
+        <span class="index">02</span>
+        <h2>Study with it</h2>
+      </div>
+      <p>
+        The <em>Atlas layers</em> tool shows one layer at a time, so you can
+        trace just the nerves of the lower limb or just the arteries of the
+        gut. <em>Quiz</em> hides every name and leaves the pointers, so you
+        can name each structure out loud and check yourself.
+      </p>
+      <div class="shots-2">
+        <figure class="shot">
+          <img src="atlas/upper-limb-plexus-quiz.jpg" width="1600" height="902" loading="lazy" alt="The brachial plexus with every label hidden and only the pointers showing." />
+          <figcaption>Quiz: names hidden, pointers kept.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="atlas/lower-limb-thigh-back-nerves-layer.jpg" width="1600" height="902" loading="lazy" alt="Hip and thigh muscles from behind, with only the nerve labels at full strength." />
+          <figcaption>Layers: everything but one layer dimmed.</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:1.25rem">
+        Plates are locked, so on an iPad you can draw over them with the
+        Pencil, drag labels where you like, or add your own, and none of it
+        moves the picture.
+      </p>
+    </section>
+
+    <!-- ===== ANKI ===== -->
+    <section class="section" id="anki">
+      <div class="section-head">
+        <span class="index">03</span>
+        <h2>Spotter cards for Anki</h2>
+      </div>
+      <p>
+        Every label is also a flashcard: the plate with a red ring on one
+        structure, and its name on the back. That's 1,051 cards in one deck
+        per region, tagged by layer, so you can drill every nerve in the body
+        or just the upper limb. They go to Anki with
+        <a href="https://github.com/arangutambo/obsidian-anki-desk" target="_blank" rel="noopener">Anki Desk</a>,
+        my free Obsidian plugin, which is included, and they keep their review
+        history when you update them.
+      </p>
+      <div class="shots-2">
+        <figure class="shot">
+          <img src="atlas/guide/guide-09-card-front.jpg" width="1400" height="1275" loading="lazy" alt="An Anki card: the brachial plexus with a red ring on one nerve." />
+          <figcaption>Front: name the ringed structure.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="atlas/guide/guide-10-card-back.jpg" width="1400" height="1275" loading="lazy" alt="The back of the card: Median nerve, Nerve." />
+          <figcaption>Back: the answer, with a link to the note.</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:1.25rem">
+        Setting it up takes about 15 minutes, with a picture for every step:
+        <a href="atlas-setup.html">read the setup guide</a>.
+      </p>
+    </section>
+
+    <!-- ===== INSIDE ===== -->
+    <section class="section" id="inside">
+      <div class="section-head">
+        <span class="index">04</span>
+        <h2>What's inside</h2>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="row-label">Thorax</span><span class="row-body">Rib cage, heart and lungs, the mediastinum, the heart from behind, the valves · 71 labels</span></div>
+        <div class="row"><span class="row-label">Upper limb</span><span class="row-body">Scapula, humerus, forearm and hand bones with origins and insertions, the muscles front and back, the brachial plexus, nerves and vessels · 172 labels</span></div>
+        <div class="row"><span class="row-label">Brain</span><span class="row-body">Lobes, gyri and sulci, functional areas, midline and base, the brainstem with every cranial nerve, circle of Willis, ventricles, internal capsule, meninges and dural sinuses · 154 labels</span></div>
+        <div class="row"><span class="row-label">Head &amp; neck</span><span class="row-body">The skull from the side, the front and inside its base, muscles of the face and neck, triangles of the neck, carotid branches, facial and cervical nerves, the pharynx and larynx · 159 labels</span></div>
+        <div class="row"><span class="row-label">Abdomen</span><span class="row-body">Viscera, stomach, coeliac trunk, duodenum and pancreas, liver, posterior wall, SMA, IMA, the portal vein, the peritoneum, the abdominal wall · 169 labels</span></div>
+        <div class="row"><span class="row-label">Pelvis</span><span class="row-body">Female and male pelvis, pelvic vessels, pelvic floor, perineum, sacral plexus, bladder, testis · 100 labels</span></div>
+        <div class="row"><span class="row-label">Lower limb</span><span class="row-body">Pelvis, femur, leg and foot bones with attachments, thigh and leg muscles, femoral triangle, lumbar plexus, nerves front and back · 153 labels</span></div>
+        <div class="row"><span class="row-label">Back</span><span class="row-body">Superficial and deep back muscles, the thoracic spine, cervical, thoracic and lumbar vertebrae, the spinal cord's coverings, sacral nerves · 73 labels</span></div>
+      </div>
+      <ul class="checks">
+        <li>648 structure notes, one for every labelled structure, ready to fill in</li>
+        <li>1,051 spotter cards for Anki, one deck per region, and the Anki Desk plugin to send them</li>
+        <li>A body map that opens each region from a figure</li>
+        <li>The Atlas layers tool (layers and quiz)</li>
+        <li>A setup guide with screenshots for every step, and a sources list for every plate</li>
+      </ul>
+      <div class="shots-2">
+        <figure class="shot">
+          <img src="atlas/brain-cranial-nerves.jpg" width="1600" height="902" loading="lazy" alt="The brainstem from the side with each cranial nerve labelled at its exit." />
+          <figcaption>Brain · cranial nerves at the brainstem.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="atlas/abdomen-coeliac.jpg" width="1600" height="902" loading="lazy" alt="The coeliac trunk and its branches around the stomach, liver and spleen." />
+          <figcaption>Abdomen · the coeliac trunk and its branches.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="atlas/head-neck-carotid.jpg" width="1600" height="902" loading="lazy" alt="The carotid arteries and their branches in the neck and face." />
+          <figcaption>Head and neck · the carotid branches.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="atlas/body-map.jpg" width="1600" height="902" loading="lazy" alt="The body map in Obsidian Canvas, one card per region laid out as a figure." />
+          <figcaption>The body map.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== NEEDS ===== -->
+    <section class="section" id="needs">
+      <div class="section-head">
+        <span class="index">05</span>
+        <h2>What you need</h2>
+      </div>
+      <ul class="checks">
+        <li><a href="https://obsidian.md" target="_blank" rel="noopener">Obsidian</a> (free) on a Mac, Windows or Linux computer, iPad or phone</li>
+        <li>The free Excalidraw community plugin</li>
+        <li>For the cards: <a href="https://apps.ankiweb.net" target="_blank" rel="noopener">Anki</a> (free on Mac and Windows) with the AnkiConnect add-on</li>
+        <li>About 15 minutes, following the <a href="atlas-setup.html">setup guide</a></li>
+      </ul>
+      <p style="margin-top:1.25rem">
+        <strong>Where the art comes from.</strong> The plates are Henry
+        Vandyke Carter's drawings from <em>Gray's Anatomy</em> (1918), which
+        are in the public domain, and every one is credited in the pack. You
+        could find the plates yourself. What you're paying for is the
+        labelling, the linking, the notes and the tools, built and checked
+        plate by plate.
+      </p>
+      <p>
+        <strong>Good to know.</strong> A few printed labels on the old plates
+        use older names; the atlas labels use current ones. It's a study aid,
+        so check anything you rely on clinically against your course and a
+        current reference.
+      </p>
+    </section>
+
+    <!-- ===== GET IT ===== -->
+    <section class="section" id="get">
+      <div class="section-head">
+        <span class="index">06</span>
+        <h2>Get it</h2>
+      </div>
+      <p>
+        One purchase through Buy Me a Coffee. You download the zip straight
+        away and keep it. Use it in as many of your own vaults as you like.
+      </p>
+      <p>
+        <a class="buy" href="https://buymeacoffee.com/tonyhad/extras" target="_blank" rel="noopener">Get the atlas on Buy Me a Coffee</a>
+      </p>
+      <p class="aside">
+        Questions before you buy? Email
+        <a href="mailto:connect@antoinejhaddad.com">connect@antoinejhaddad.com</a>.
+      </p>
+    </section>
+
+    <footer class="foot">
+      <span>© <span id="year">2026</span> Antoine Haddad</span>
+      <span><a href="beyond.html">Beyond the lab</a> · <a href="index.html">Main</a></span>
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

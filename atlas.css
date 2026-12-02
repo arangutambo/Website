@@ -1,0 +1,77 @@
+/* Anatomy Atlas page: figures and the buy panel. Same rules as the rest of the site:
+   squared edges, 2px ink borders, no shadows, colours from the bark palette. */
+
+.shot {
+  margin: 1.25rem 0 0;
+  border: 1.5px solid var(--border);
+  background: #fff;
+}
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.shot figcaption {
+  padding: 0.55rem 0.8rem;
+  border-top: 1.5px solid var(--border);
+  background: var(--paper);
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.shots-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 1.25rem;
+}
+.shots-2 .shot { margin: 0; }
+
+.buy {
+  display: inline-block;
+  padding: 0.8em 1.3em;
+  border: 2px solid var(--border);
+  background: var(--rust);
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 120ms linear;
+}
+.buy:hover,
+.buy:focus-visible {
+  background: var(--ink);
+  outline: none;
+}
+.section a.buy { text-decoration: none; }
+.section a.buy:hover { color: var(--paper); }
+
+.checks {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  max-width: 62ch;
+}
+.checks li {
+  position: relative;
+  padding: 0.35rem 0 0.35rem 1.4rem;
+  border-bottom: 1px solid var(--paper-2);
+}
+.checks li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.85rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  background: var(--accent);
+}
+
+@media (max-width: 560px) {
+  .shots-2 { grid-template-columns: 1fr; }
+}

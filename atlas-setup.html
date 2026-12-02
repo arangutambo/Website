@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anatomy Atlas setup guide — Antoine Haddad</title>
+  <meta name="description" content="Set up the Anatomy Atlas in Obsidian and send its 1,051 spotter cards to Anki with Anki Desk, step by step with screenshots." />
+  <meta name="author" content="Antoine Haddad" />
+  <meta property="og:title" content="Anatomy Atlas setup guide" />
+  <meta property="og:description" content="Obsidian, Excalidraw, Anki and Anki Desk, step by step with screenshots." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://antoinejhaddad.com/atlas-setup.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="atlas.css" />
+</head>
+<body>
+  <main class="frame">
+
+    <div class="palette" aria-hidden="true">
+      <span style="background:var(--brown)"></span>
+      <span style="background:var(--rust)"></span>
+      <span style="background:var(--green)"></span>
+      <span style="background:var(--paper-2)"></span>
+    </div>
+
+    <header class="hero">
+      <p class="eyebrow"><a href="atlas.html">← Anatomy Atlas</a></p>
+      <h1>Setup&nbsp;guide</h1>
+      <p class="role">About 15 minutes · Obsidian · Anki</p>
+      <p class="lede">
+        From unzipping the atlas to studying its cards in Anki. Every step has
+        a picture, and the red boxes show where to click. The same guide is in
+        the download as <em>Setup guide</em>.
+      </p>
+      <nav class="chips" aria-label="Parts">
+        <a class="chip" href="#obsidian">1 · Obsidian</a>
+        <a class="chip" href="#anki">2 · Anki</a>
+        <a class="chip" href="#tips">Tips</a>
+      </nav>
+    </header>
+
+    <section class="section" id="need">
+      <div class="section-head"><span class="index">00</span><h2>You need</h2></div>
+      <ul class="checks">
+        <li><a href="https://obsidian.md" target="_blank" rel="noopener">Obsidian</a> (free)</li>
+        <li><a href="https://apps.ankiweb.net" target="_blank" rel="noopener">Anki</a> for your computer (free on Mac and Windows), only for the flashcards</li>
+      </ul>
+    </section>
+
+    <section class="section" id="obsidian">
+      <div class="section-head"><span class="index">01</span><h2>The atlas in Obsidian</h2></div>
+      <p><strong>1. Install Excalidraw.</strong> Open <em>Settings → Community plugins</em>. If restricted mode is on, turn it off. Click <em>Browse</em>, search for Excalidraw, then <em>Install</em> and <em>Enable</em>.</p>
+      <p><strong>2. Add the atlas.</strong> Unzip the download and drag the whole <em>Anatomy Atlas</em> folder into your vault. Open <em>Body map</em> and click a region. Every label is a link to its structure's note.</p>
+      <figure class="shot"><img src="atlas/body-map.jpg" width="1600" height="902" loading="lazy" alt="The body map in Obsidian, one card per body region." /><figcaption>The body map.</figcaption></figure>
+      <p style="margin-top:1.25rem"><strong>3. Turn on layers and quiz.</strong> In <em>Settings → Excalidraw</em>, set <em>Excalidraw Automate script folder</em> to <code>Anatomy Atlas/Excalidraw script</code>, including any folder you put the atlas inside. It's case-sensitive. Then reload Obsidian.</p>
+      <figure class="shot"><img src="atlas/guide/guide-11-script-folder.jpg" width="1400" height="880" loading="lazy" alt="Excalidraw settings with the script folder setting outlined in red." /><figcaption>Settings → Excalidraw → script folder.</figcaption></figure>
+      <p style="margin-top:1.25rem">In any region, press Ctrl/Cmd-P and run <em>Atlas layers</em>.</p>
+      <figure class="shot"><img src="atlas/guide/guide-12-layers-menu.jpg" width="1400" height="880" loading="lazy" alt="The Atlas layers menu: Everything, Quiz, Arteries, Bones, Muscles, Nerves, Veins." /><figcaption>Pick a layer, the quiz, or everything.</figcaption></figure>
+    </section>
+
+    <section class="section" id="anki">
+      <div class="section-head"><span class="index">02</span><h2>The flashcards in Anki</h2></div>
+      <p>The download's <em>Cards</em> folder holds 1,051 spotter cards. The free Anki Desk plugin (included) sends them to Anki through Anki's AnkiConnect add-on. Nothing leaves your computer.</p>
+      <p><strong>4. Install AnkiConnect.</strong> In Anki, open <em>Tools → Add-ons</em> and click <em>Get Add-ons…</em></p>
+      <figure class="shot"><img src="atlas/guide/guide-01-anki-addons.jpg" width="1280" height="840" loading="lazy" alt="Anki's Add-ons window with Get Add-ons outlined." /><figcaption>Tools → Add-ons → Get Add-ons…</figcaption></figure>
+      <p style="margin-top:1.25rem">Paste the code <code>2055492159</code>, click <em>OK</em>, then quit and reopen Anki.</p>
+      <figure class="shot" style="max-width:420px"><img src="atlas/guide/guide-02-anki-code.jpg" width="672" height="490" loading="lazy" alt="Anki's Install Add-on dialog with the code 2055492159 entered." /><figcaption>Code 2055492159.</figcaption></figure>
+      <p style="margin-top:1.25rem"><strong>5. Install Anki Desk.</strong> In Obsidian's <em>Settings → Community plugins</em>, click the folder icon next to <em>Installed plugins</em>.</p>
+      <figure class="shot"><img src="atlas/guide/guide-03-plugins-folder.jpg" width="1400" height="880" loading="lazy" alt="Obsidian's community plugins settings with the open-plugins-folder icon outlined." /><figcaption>Open the plugins folder.</figcaption></figure>
+      <p style="margin-top:1.25rem">Copy the <em>anki-desk</em> folder from <em>Anatomy Atlas/Anki Desk plugin</em> into it, click the refresh icon, and turn Anki Desk on.</p>
+      <figure class="shot"><img src="atlas/guide/guide-04-enable-anki-desk.jpg" width="1400" height="880" loading="lazy" alt="Anki Desk listed under installed plugins, with refresh and its toggle outlined." /><figcaption>Refresh, then turn it on.</figcaption></figure>
+      <p style="margin-top:1.25rem"><strong>6. Check one setting.</strong> <em>Settings → Anki Desk → AnkiConnect address</em> should read <code>http://127.0.0.1:8765</code>, which is the default.</p>
+      <figure class="shot"><img src="atlas/guide/guide-05-anki-desk-settings.jpg" width="1400" height="880" loading="lazy" alt="Anki Desk settings with the AnkiConnect address outlined." /><figcaption>Leave the address as it is.</figcaption></figure>
+      <p style="margin-top:1.25rem"><strong>7. Sync.</strong> With Anki open, press Ctrl/Cmd-P in Obsidian and run <em>Anki Desk: Sync cards to Anki</em>.</p>
+      <figure class="shot"><img src="atlas/guide/guide-06-sync-command.jpg" width="1400" height="880" loading="lazy" alt="Obsidian's command palette showing Anki Desk: Sync cards to Anki." /><figcaption>Anki Desk: Sync cards to Anki.</figcaption></figure>
+      <figure class="shot"><img src="atlas/guide/guide-07-sync-finished.jpg" width="1400" height="880" loading="lazy" alt="Sync finished: New cards added: 1051." /><figcaption>The first sync takes a minute or two.</figcaption></figure>
+      <p style="margin-top:1.25rem"><strong>8. Study.</strong> Anki now has an <em>Anatomy Atlas</em> deck with one subdeck per region.</p>
+      <figure class="shot"><img src="atlas/guide/guide-08-anki-decks.jpg" width="1400" height="777" loading="lazy" alt="Anki's deck list showing Anatomy Atlas and its eight region subdecks." /><figcaption>One deck per region.</figcaption></figure>
+      <div class="shots-2">
+        <figure class="shot"><img src="atlas/guide/guide-09-card-front.jpg" width="1400" height="1275" loading="lazy" alt="A card front: the brachial plexus with a red ring on the median nerve." /><figcaption>Front: name the ringed structure.</figcaption></figure>
+        <figure class="shot"><img src="atlas/guide/guide-10-card-back.jpg" width="1400" height="1275" loading="lazy" alt="The card back: Median nerve, Nerve, and a link back to the note." /><figcaption>Back: the answer, and a link to the note.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="tips">
+      <div class="section-head"><span class="index">03</span><h2>Tips</h2></div>
+      <ul class="checks">
+        <li>Anki shows 20 new cards a day per deck by default. Change it with the cog next to a deck.</li>
+        <li>Cards are tagged by region and layer. A filtered deck with <code>tag:atlas::nerves</code> gives you every nerve in the body.</li>
+        <li>Sync Anki to AnkiWeb as usual and the cards, plates included, appear on AnkiMobile or AnkiDroid.</li>
+        <li>Some plates carry Gray's own small printed labels. Try not to read them.</li>
+        <li>Can't reach Anki? Anki must be open, with AnkiConnect installed and Anki restarted once since.</li>
+      </ul>
+      <p style="margin-top:1.25rem"><a class="buy" href="atlas.html#get">Get the atlas</a></p>
+    </section>
+
+    <footer class="foot">
+      <span>© <span id="year">2026</span> Antoine Haddad</span>
+      <span><a href="atlas.html">Anatomy Atlas</a> · <a href="beyond.html">Beyond the lab</a></span>
+    </footer>
+
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
